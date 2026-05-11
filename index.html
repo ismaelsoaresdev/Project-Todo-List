@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odin Todo List</title>
+</head>
+<body>
+    <header>
+        <h1>Todo Planner</h1>
+        <button id="new-project-btn">+ New Project</button>
+    </header>
+
+    <main id="projects-container"></main>
+
+    <dialog id="todo-modal">
+        <form id="todoForm">
+            <h2>Add New Task</h2>
+            <input type="text" id="t-title" placeholder="Task Title" required>
+            <textarea id="t-desc" placeholder="Task Details"></textarea>
+            <input type="date" id="t-date" required>
+            <select id="t-prio">
+                <option value="low">Low Priority</option>
+                <option value="medium" selected>Medium Priority</option>
+                <option value="high">High Priority</option>
+            </select>
+            <button type="submit" style="background: #2563eb; color: white;">Save Task</button>
+            <button type="button" onclick="this.closest('dialog').close()">Cancel</button>
+        </form>
+    </dialog>
+
+    <script src="main.js"></script>
+</body>
+</html>
