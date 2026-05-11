@@ -1,0 +1,30 @@
+{
+  "name": "project-todo-list",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ismaelsoaresdev/Project-Todo-List.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ismaelsoaresdev/Project-Todo-List/issues"
+  },
+  "homepage": "https://github.com/ismaelsoaresdev/Project-Todo-List#readme",
+  "devDependencies": {
+    "css-loader": "^7.1.4",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.106.2",
+    "webpack-cli": "^7.0.2"
+  },
+  "dependencies": {
+    "date-fns": "^4.1.0"
+  }
+}
